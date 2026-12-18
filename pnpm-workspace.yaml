@@ -1,0 +1,6 @@
+nodeLinker: hoisted
+symlink: false
+packageImportMethod: copy
+strictDepBuilds: false
+ignoredBuiltDependencies:
+  - sharp
